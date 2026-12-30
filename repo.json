@@ -10,7 +10,13 @@
     "RepoUrl": "https://github.com/cheebers-plogs/FlipScan",
     "IconUrl": "https://raw.githubusercontent.com/cheebers-plogs/FlipScan/main/icon.png",
     "ApplicableVersion": "any",
-    "Tags": ["universalis", "market", "flip", "trading", "marketboard"],
+    "Tags": [
+      "universalis",
+      "market",
+      "flip",
+      "trading",
+      "marketboard"
+    ],
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
@@ -30,7 +36,12 @@
     "RepoUrl": "https://github.com/cheebers-plogs/TomestoneProfit",
     "IconUrl": "https://raw.githubusercontent.com/cheebers-plogs/TomestoneProfit/main/icon.png",
     "ApplicableVersion": "any",
-    "Tags": ["economy", "utility", "tomestones", "marketboard"],
+    "Tags": [
+      "economy",
+      "utility",
+      "tomestones",
+      "marketboard"
+    ],
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
@@ -50,7 +61,12 @@
     "RepoUrl": "https://github.com/cheebers-plogs/RetainerPriceAdjuster",
     "IconUrl": "https://raw.githubusercontent.com/cheebers-plogs/RetainerPriceAdjuster/main/icon.png",
     "ApplicableVersion": "any",
-    "Tags": ["retainer", "marketboard", "price", "undercut"],
+    "Tags": [
+      "retainer",
+      "marketboard",
+      "price",
+      "undercut"
+    ],
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
@@ -58,5 +74,30 @@
     "DownloadLinkTesting": null,
     "DownloadLinkUpdate": "https://github.com/cheebers-plogs/RetainerPriceAdjuster/releases/download/v1.0.0.0/RetainerPriceAdjuster.zip",
     "LastUpdate": "1798558468"
+  },
+  {
+    "Author": "cheebers",
+    "Name": "Faloop S-Rank Tracker",
+    "Punchline": "Faloop S-rank spawns, in-game.",
+    "Description": "Posts S-rank spawn/death notifications from faloop.app into FFXIV chat (the same info the Faloop Discord bot sends), with clickable map links and a per-region data-center filter, so you never have to watch Discord. Command: /ftracker",
+    "InternalName": "FaloopTracker",
+    "AssemblyVersion": "1.0.0.0",
+    "TestingAssemblyVersion": null,
+    "RepoUrl": "https://github.com/cheebers-plogs/FaloopTracker",
+    "IconUrl": "https://raw.githubusercontent.com/cheebers-plogs/FaloopTracker/main/icon.png",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "faloop",
+      "hunt",
+      "srank",
+      "notifications"
+    ],
+    "DalamudApiLevel": 15,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/cheebers-plogs/FaloopTracker/releases/download/v1.0.0.0/FaloopTracker.zip",
+    "DownloadLinkTesting": null,
+    "DownloadLinkUpdate": "https://github.com/cheebers-plogs/FaloopTracker/releases/download/v1.0.0.0/FaloopTracker.zip",
+    "LastUpdate": "1798621016"
   }
 ]
