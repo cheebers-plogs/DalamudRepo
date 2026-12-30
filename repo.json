@@ -54,9 +54,9 @@
     "Author": "cheebers",
     "Name": "Retainer Price Adjuster",
     "Punchline": "Adjusts all your retainer sell prices with safety limits.",
-    "Description": "Goes through your retainers one by one, checks current market listings in-game, and undercuts the lowest competitor price by a small margin. Skips items when the new price would drop too aggressively, fall below a minimum, or when you are already the cheapest seller.",
+    "Description": "Goes through your retainers one by one, checks current market listings in-game, and undercuts the lowest competitor price by a small margin. Skips items when the new price would drop too aggressively, fall below a minimum, or when you are already the cheapest seller. Optional auto-repeat with a persisted schedule, skips retainers with nothing on the market board, and yields to AutoRetainer around venture completions.",
     "InternalName": "RetainerPriceAdjuster",
-    "AssemblyVersion": "1.0.0.0",
+    "AssemblyVersion": "1.1.0.0",
     "TestingAssemblyVersion": null,
     "RepoUrl": "https://github.com/cheebers-plogs/RetainerPriceAdjuster",
     "IconUrl": "https://raw.githubusercontent.com/cheebers-plogs/RetainerPriceAdjuster/main/icon.png",
@@ -70,10 +70,10 @@
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/cheebers-plogs/RetainerPriceAdjuster/releases/download/v1.0.0.0/RetainerPriceAdjuster.zip",
+    "DownloadLinkInstall": "https://github.com/cheebers-plogs/RetainerPriceAdjuster/releases/download/v1.1.0.0/RetainerPriceAdjuster.zip",
     "DownloadLinkTesting": null,
-    "DownloadLinkUpdate": "https://github.com/cheebers-plogs/RetainerPriceAdjuster/releases/download/v1.0.0.0/RetainerPriceAdjuster.zip",
-    "LastUpdate": "1798558468"
+    "DownloadLinkUpdate": "https://github.com/cheebers-plogs/RetainerPriceAdjuster/releases/download/v1.1.0.0/RetainerPriceAdjuster.zip",
+    "LastUpdate": "1798621766"
   },
   {
     "Author": "cheebers",
